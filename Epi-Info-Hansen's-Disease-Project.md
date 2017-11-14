@@ -5,6 +5,7 @@ A couple of opening paragraphs describing what the project does
 1. [Installation](https://github.com/Epi-Info/Epi-Info-Community-Edition/wiki/Epi-Info-Hansen's-Disease-Project#installation)
 2. [Main Menu](https://github.com/Epi-Info/Epi-Info-Community-Edition/wiki/Epi-Info-Hansen's-Disease-Project#main-menu)
 3. [Case Form](https://github.com/Epi-Info/Epi-Info-Community-Edition/wiki/Epi-Info-Hansen's-Disease-Project#case-form)
+4. Etc.
 ### **Installation**
 [The link to the latest version](https://drive.google.com/file/d/0B88n4vbzOpXSTlI3cXJvUlJnc2s/view?ts=59fcbafb), how to get started initially, and how to change versions.
 <br><br>[Back to top](https://github.com/Epi-Info/Epi-Info-Community-Edition/wiki/Epi-Info-Hansen's-Disease-Project)
