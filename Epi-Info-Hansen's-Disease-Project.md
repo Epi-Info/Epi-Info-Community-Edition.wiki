@@ -1,9 +1,15 @@
 ![Epi Info](https://github.com/zfj4/Epi-Info-iOS/blob/master/epi_info_logo_full_half.png)
 ### **Introduction**
 A couple of opening paragraphs describing what the project does
+### **Contents**
+[Installation]()
+[Main Menu]()
+[Case Form]()
 ### **Installation**
 [The link to the latest version](https://drive.google.com/file/d/0B88n4vbzOpXSTlI3cXJvUlJnc2s/view?ts=59fcbafb), how to get started initially, and how to change versions.
 ### **Main Menu**
+Describe the main menu with images like this one.
 ![Main Menu Image](https://github.com/Epi-Info/Image-Repository/blob/master/Hansens_Main_menu.png)
 ### **Case Form**
+Describe the Case Form with images like this one. (Maybe split this into pages.)
 ![Case Form Image](https://github.com/Epi-Info/Image-Repository/blob/master/Watermarked_Hansens_Case_Form.png)
