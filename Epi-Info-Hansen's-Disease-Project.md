@@ -13,4 +13,4 @@ Describe the main menu with images like this one.
 ### **Case Form**
 Describe the Case Form with images like this one. (Maybe split this into pages.)
 ![Case Form Image](https://github.com/Epi-Info/Image-Repository/blob/master/Watermarked_Hansens_Case_Form.png)
-[Back to top]([Case Form](https://github.com/Epi-Info/Epi-Info-Community-Edition/wiki/Epi-Info-Hansen's-Disease-Project)
+[Back to top](https://github.com/Epi-Info/Epi-Info-Community-Edition/wiki/Epi-Info-Hansen's-Disease-Project)
