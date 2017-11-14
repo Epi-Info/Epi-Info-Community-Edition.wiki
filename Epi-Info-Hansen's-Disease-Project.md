@@ -7,12 +7,12 @@ A couple of opening paragraphs describing what the project does
 3. [Case Form](https://github.com/Epi-Info/Epi-Info-Community-Edition/wiki/Epi-Info-Hansen's-Disease-Project#case-form)
 ### **Installation**
 [The link to the latest version](https://drive.google.com/file/d/0B88n4vbzOpXSTlI3cXJvUlJnc2s/view?ts=59fcbafb), how to get started initially, and how to change versions.
-[Back to top](https://github.com/Epi-Info/Epi-Info-Community-Edition/wiki/Epi-Info-Hansen's-Disease-Project)
+<br>[Back to top](https://github.com/Epi-Info/Epi-Info-Community-Edition/wiki/Epi-Info-Hansen's-Disease-Project)
 ### **Main Menu**
 Describe the main menu with images like this one.
 ![Main Menu Image](https://github.com/Epi-Info/Image-Repository/blob/master/Hansens_Main_menu.png)
-[Back to top](https://github.com/Epi-Info/Epi-Info-Community-Edition/wiki/Epi-Info-Hansen's-Disease-Project)
+<br>[Back to top](https://github.com/Epi-Info/Epi-Info-Community-Edition/wiki/Epi-Info-Hansen's-Disease-Project)
 ### **Case Form**
 Describe the Case Form with images like this one. (Maybe split this into pages.)
 ![Case Form Image](https://github.com/Epi-Info/Image-Repository/blob/master/Watermarked_Hansens_Case_Form.png)
-[Back to top](https://github.com/Epi-Info/Epi-Info-Community-Edition/wiki/Epi-Info-Hansen's-Disease-Project)
+<br>[Back to top](https://github.com/Epi-Info/Epi-Info-Community-Edition/wiki/Epi-Info-Hansen's-Disease-Project)
