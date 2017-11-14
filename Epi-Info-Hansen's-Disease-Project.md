@@ -2,7 +2,7 @@
 ### **Introduction**
 A couple of opening paragraphs describing what the project does
 ### **Contents**
-[Installation]()
+[Installation](https://github.com/Epi-Info/Epi-Info-Community-Edition/wiki/Epi-Info-Hansen's-Disease-Project#installation)<br>
 [Main Menu]()
 [Case Form]()
 ### **Installation**
