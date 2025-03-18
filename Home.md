@@ -1,2 +1,2 @@
 # **Epi Info Community Edition**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;![Epi Info Form](https://github.com/zfj4/Epi-Info-iOS/blob/master/epi_info_logo_full_half.png)
-See <a href="https://github.com/zfj4/WikiDrafts/blob/main/ERPS.md">ERPS</a> for an overview of Epi Info/R/Python/SQLite interoperability.<br><br>
+See <a href="ERPS.md">ERPS</a> for an overview of Epi Info/R/Python/SQLite interoperability.<br><br>
